@@ -1,0 +1,11 @@
+# Setup Log
+
+## 2026-11-30
+- Created isolated host-only network (VMnet2, 172.16.10.0/24)
+- Built DC01 (Windows Server 2025), promoted to domain controller for mangrove.local
+- Created 11 fictional bank employees across 5 departments (scripts/create-users.ps1)
+
+## 2026-12-01
+- Built TELLER-01 (Windows 11 Enterprise), joined to mangrove.local
+- Installed Sysmon v15.22 on DC01 and TELLER-01 using the SwiftOnSecurity config
+- Confirmed Sysmon logs are admin-only (domain user mlopez gets Access Denied)
