@@ -9,3 +9,6 @@
 - Built TELLER-01 (Windows 11 Enterprise), joined to mangrove.local
 - Installed Sysmon v15.22 on DC01 and TELLER-01 using the SwiftOnSecurity config
 - Confirmed Sysmon logs are admin-only (domain user mlopez gets Access Denied)
+- Built SPLUNK01 (Ubuntu, Splunk Enterprise 10.6) with 10 GB developer license, indexes sysmon and wineventlog, receiving on 9997
+- Installed Universal Forwarders on DC01 and TELLER-01 (configs/inputs.conf)
+- Troubleshooting: Security log missing because forwarder ran as a low-privilege service account; fixed by running it as LocalSystem
