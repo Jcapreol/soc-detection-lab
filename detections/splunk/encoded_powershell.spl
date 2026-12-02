@@ -1,0 +1,2 @@
+index=sysmon EventCode=1 Image="*\\powershell.exe" (CommandLine="* -e *" OR CommandLine="*-enc*" OR CommandLine="*-EncodedCommand*")
+| table _time host User ParentImage Image CommandLine
