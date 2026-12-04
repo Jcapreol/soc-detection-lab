@@ -1,5 +1,12 @@
 # SOC Detection Lab
 
+![Splunk](https://img.shields.io/badge/SIEM-Splunk-black?logo=splunk&logoColor=white)
+![MITRE ATT&CK](https://img.shields.io/badge/Mapped_to-MITRE_ATT%26CK-red)
+![Sigma](https://img.shields.io/badge/Rules-Sigma-00a4ef)
+![Atomic Red Team](https://img.shields.io/badge/Attacks-Atomic_Red_Team-d29922)
+![Security+](https://img.shields.io/badge/CompTIA-Security%2B-e4002b)
+![Status](https://img.shields.io/badge/Status-Active-3fb950)
+
 > A home-built security operations lab where I attack a fictional bank, then catch myself doing it.
 
 I built an isolated Active Directory network for a made-up bank, **Mangrove Savings & Trust**, wired it into Splunk, and started writing detections for real attacker techniques. Every detection here was built by running the actual attack, watching what it left in the logs, and tuning a rule until it fired on the threat and stayed quiet on normal activity.
